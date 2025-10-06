@@ -5,7 +5,7 @@
 @layer base {
   html,
   body {
-    @apply font-roboto font-normal text-base;
+    @apply p-0 m-0 box-border font-roboto font-normal text-base;
   }
 
   .swiper {
