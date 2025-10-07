@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import accordions from '../constant/accordion';
+import { dataAccordion } from '../assets/accordion/data-accordion';
 
 const Couple = (props) => {
   const [activeAccordion, setActiveAccordion] = useState('ipad-mac');
@@ -17,12 +18,12 @@ const Couple = (props) => {
   const getImageSrc = () => {
     switch (activeAccordion) {
       case 'ipad-iphone':
-        return '/src/assets/accordion/ipad-iphone.png';
+        return `${dataAccordion.ipadIphone}`;
       case 'ipad-watch':
-        return '/src/assets/accordion/ipad-watch.jpg';
+        return `${dataAccordion.ipadWatch}`;
       case 'ipad-mac':
       default:
-        return '/src/assets/accordion/ipad-mac.png';
+        return `${dataAccordion.ipadMac}`;
     }
   };
 
