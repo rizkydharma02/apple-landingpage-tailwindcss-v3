@@ -1,37 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  /* Existing styles */
   html,
   body {
-    @apply p-0 m-0 box-border font-roboto font-normal text-base;
+    @apply box-border m-0 p-0 font-lato font-normal text-base;
   }
+}
 
+@layer components {
+  /* Swiper container */
   .swiper {
-    @apply w-full h-[800px];
+    @apply relative px-[133px] w-full h-auto;
   }
 
+  /* Individual slides */
   .swiper-slide {
-    @apply w-[405px] flex;
+    @apply w-[405px] h-[750px] transition-all duration-300;
   }
 
-  .btn-next {
-    @apply h-9 w-9 rounded-full flex jutify-center items-center bg-[#E2E2E6];
+  /* Slide content */
+  .swiper-slide > div {
+    @apply bg-cover bg-no-repeat bg-center p-8 rounded-[28px] w-full h-full;
   }
 
+  /* Navigation buttons */
+  .btn-next,
   .btn-prev {
-    @apply h-9 w-9 rounded-full flex justify-center items-center bg-[#E2E2E6];
+    @apply flex justify-center items-center bg-[#E2E2E6] rounded-full w-12 h-12 
+           transition-all duration-300 hover:bg-[#d2d2d6] cursor-pointer z-10;
   }
 
+  .btn-next svg,
+  .btn-prev svg {
+    @apply w-6 h-6 text-[#1d1d1f];
+  }
+
+  /* Disabled state for navigation buttons */
   .btn-next.swiper-button-disabled,
   .btn-prev.swiper-button-disabled {
     @apply opacity-40 cursor-not-allowed;
   }
 
+  /* Navigation container */
+  .swiper-navigation {
+    @apply flex justify-end gap-4 mt-6 pr-[133px];
+  }
+
+  /* Slide hover effect */
+  .swiper-slide:hover {
+    @apply scale-105 transform;
+  }
+
+  /* Card content */
+  .card-content {
+    @apply flex flex-col justify-between h-full;
+  }
+
+  /* Text styles */
+  .slide-title {
+    @apply mb-2 font-semibold text-white text-base;
+  }
+
+  .slide-description {
+    @apply font-semibold text-[28px] text-white leading-normal;
+  }
+
+  /* Button styles */
+  .plus-button {
+    @apply flex justify-center items-center bg-[#4A4143] ml-auto rounded-full w-9 h-9
+           hover:bg-[#5a5153] transition-all duration-300;
+  }
+
+  /* Grid list (existing) */
   .grid-list {
     grid-template-rows: minmax(152px, max-content) minmax(86px, max-content) minmax(112px, max-content);
-
     @apply gap-[40px];
   }
 }

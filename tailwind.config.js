@@ -3,13 +3,21 @@ export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      backgroundImage: {
+        'swiper-card-1': "url('/src/assets/slider/productive.jpg')",
+        'swiper-card-2': "url('/src/assets/slider/creative.jpg')",
+        'swiper-card-3': "url('/src/assets/slider/learning.jpg')",
+        'swiper-card-4': "url('/src/assets/slider/entertaint.jpg')",
+        'swiper-card-5': "url('/src/assets/slider/pencil.jpg')",
+        'swiper-card-6': "url('/src/assets/slider/ipados.jpg')",
+      },
       fontSize: {
         xxs: ['10px', '12px'],
         heading: ['80px', '84px'],
         subheading: ['28px', '32px'],
       },
       fontFamily: {
-        roboto: ['Roboto', 'sans-serif'],
+        lato: ['Lato', 'sans-serif'],
       },
       colors: {
         background: '#FAFAFC',
