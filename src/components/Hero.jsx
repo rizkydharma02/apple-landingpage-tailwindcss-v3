@@ -1,4 +1,3 @@
-import { dataSlider } from '../assets/slider/data-slider';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from 'react';
@@ -65,7 +64,7 @@ const Hero = (props) => {
         >
           {/* Slider 1 */}
           <SwiperSlide data-aos={props.animationCard2} data-aos-delay={props.animationDelayCard2}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.productive})` }}>
+            <div className="bg-swiper-card-1 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">Produktivitas</p>
@@ -85,7 +84,7 @@ const Hero = (props) => {
 
           {/* Slider 2 */}
           <SwiperSlide data-aos={props.animationCard3} data-aos-delay={props.animationDelayCard3}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.creative})` }}>
+            <div className="bg-swiper-card-2 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">Kreativitas</p>
@@ -105,7 +104,7 @@ const Hero = (props) => {
 
           {/* Slider 3 */}
           <SwiperSlide data-aos={props.animationCard4} data-aos-delay={props.animationDelayCard4}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.learning})` }}>
+            <div className="bg-swiper-card-3 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">Belajar</p>
@@ -125,7 +124,7 @@ const Hero = (props) => {
 
           {/* Slider 4 */}
           <SwiperSlide data-aos={props.animationCard5} data-aos-delay={props.animationDelayCard5}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.entertaint})` }}>
+            <div className="bg-swiper-card-4 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">Hiburan</p>
@@ -146,7 +145,7 @@ const Hero = (props) => {
 
           {/* Slider 5 */}
           <SwiperSlide data-aos={props.animationCard6} data-aos-delay={props.animationDelayCard6}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.pencil})` }}>
+            <div className="bg-swiper-card-5 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">Apple Pencil</p>
@@ -166,7 +165,7 @@ const Hero = (props) => {
 
           {/* Slider 6 */}
           <SwiperSlide data-aos={props.animationCard7} data-aos-delay={props.animationDelayCard7}>
-            <div className="bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all" style={{ backgroundImage: `url(${dataSlider.ipadOS})` }}>
+            <div className="bg-swiper-card-6 bg-cover bg-no-repeat my-auto p-[32px] rounded-[28px] w-full h-[750px] hover:scale-105 transition-all">
               <div className="flex flex-col justify-between h-full">
                 <div className="flex flex-col">
                   <p className="mb-2 font-semibold text-white text-base">iPadOS + Aplikasi</p>
